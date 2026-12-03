@@ -1,0 +1,343 @@
+{
+  "raw_shape": [
+    344,
+    7
+  ],
+  "raw_dtypes": {
+    "species": "str",
+    "island": "str",
+    "bill_length_mm": "float64",
+    "bill_depth_mm": "float64",
+    "flipper_length_mm": "float64",
+    "body_mass_g": "float64",
+    "sex": "str"
+  },
+  "raw_missing": {
+    "species": 0,
+    "island": 0,
+    "bill_length_mm": 2,
+    "bill_depth_mm": 2,
+    "flipper_length_mm": 2,
+    "body_mass_g": 2,
+    "sex": 11
+  },
+  "raw_duplicates": 0,
+  "raw_describe": {
+    "bill_length_mm": {
+      "count": 342.0,
+      "mean": 43.92,
+      "std": 5.46,
+      "min": 32.1,
+      "25%": 39.22,
+      "50%": 44.45,
+      "75%": 48.5,
+      "max": 59.6
+    },
+    "bill_depth_mm": {
+      "count": 342.0,
+      "mean": 17.15,
+      "std": 1.97,
+      "min": 13.1,
+      "25%": 15.6,
+      "50%": 17.3,
+      "75%": 18.7,
+      "max": 21.5
+    },
+    "flipper_length_mm": {
+      "count": 342.0,
+      "mean": 200.92,
+      "std": 14.06,
+      "min": 172.0,
+      "25%": 190.0,
+      "50%": 197.0,
+      "75%": 213.0,
+      "max": 231.0
+    },
+    "body_mass_g": {
+      "count": 342.0,
+      "mean": 4201.75,
+      "std": 801.95,
+      "min": 2700.0,
+      "25%": 3550.0,
+      "50%": 4050.0,
+      "75%": 4750.0,
+      "max": 6300.0
+    }
+  },
+  "sex_values_before": {
+    "MALE": 168,
+    "FEMALE": 165,
+    "NaN": 11
+  },
+  "invalid_numeric_rows": 0,
+  "rows_all_numeric_missing": 2,
+  "sex_missing_filled": 9,
+  "outliers_iqr": {
+    "bill_length_mm": 0,
+    "bill_depth_mm": 0,
+    "flipper_length_mm": 0,
+    "body_mass_g": 0
+  },
+  "clean_shape": [
+    342,
+    7
+  ],
+  "clean_missing": {
+    "species": 0,
+    "island": 0,
+    "bill_length_mm": 0,
+    "bill_depth_mm": 0,
+    "flipper_length_mm": 0,
+    "body_mass_g": 0,
+    "sex": 0
+  },
+  "clean_duplicates": 0,
+  "clean_dtypes": {
+    "species": "category",
+    "island": "category",
+    "bill_length_mm": "float64",
+    "bill_depth_mm": "float64",
+    "flipper_length_mm": "float64",
+    "body_mass_g": "float64",
+    "sex": "category"
+  },
+  "scaled_mean": [
+    0.0,
+    -0.0,
+    -0.0,
+    0.0
+  ],
+  "scaled_std": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "eda_table": [
+    {
+      "variable": "bill_length_mm",
+      "count": 342.0,
+      "mean": 43.92,
+      "median": 44.45,
+      "mode": 41.1,
+      "min": 32.1,
+      "max": 59.6,
+      "std": 5.46
+    },
+    {
+      "variable": "bill_depth_mm",
+      "count": 342.0,
+      "mean": 17.15,
+      "median": 17.3,
+      "mode": 17.0,
+      "min": 13.1,
+      "max": 21.5,
+      "std": 1.97
+    },
+    {
+      "variable": "flipper_length_mm",
+      "count": 342.0,
+      "mean": 200.92,
+      "median": 197.0,
+      "mode": 190.0,
+      "min": 172.0,
+      "max": 231.0,
+      "std": 14.06
+    },
+    {
+      "variable": "body_mass_g",
+      "count": 342.0,
+      "mean": 4201.75,
+      "median": 4050.0,
+      "mode": 3800.0,
+      "min": 2700.0,
+      "max": 6300.0,
+      "std": 801.95
+    }
+  ],
+  "corr": {
+    "bill_length_mm": {
+      "bill_length_mm": 1.0,
+      "bill_depth_mm": -0.235,
+      "flipper_length_mm": 0.656,
+      "body_mass_g": 0.595
+    },
+    "bill_depth_mm": {
+      "bill_length_mm": -0.235,
+      "bill_depth_mm": 1.0,
+      "flipper_length_mm": -0.584,
+      "body_mass_g": -0.472
+    },
+    "flipper_length_mm": {
+      "bill_length_mm": 0.656,
+      "bill_depth_mm": -0.584,
+      "flipper_length_mm": 1.0,
+      "body_mass_g": 0.871
+    },
+    "body_mass_g": {
+      "bill_length_mm": 0.595,
+      "bill_depth_mm": -0.472,
+      "flipper_length_mm": 0.871,
+      "body_mass_g": 1.0
+    }
+  },
+  "species_counts": {
+    "Adelie": 151,
+    "Gentoo": 123,
+    "Chinstrap": 68
+  },
+  "island_counts": {
+    "Biscoe": 167,
+    "Dream": 124,
+    "Torgersen": 51
+  },
+  "sex_counts": {
+    "MALE": 168,
+    "FEMALE": 165,
+    "UNKNOWN": 9
+  },
+  "mass_by_species": {
+    "Adelie": {
+      "mean": 3700.7,
+      "median": 3700.0,
+      "std": 458.6
+    },
+    "Chinstrap": {
+      "mean": 3733.1,
+      "median": 3700.0,
+      "std": 384.3
+    },
+    "Gentoo": {
+      "mean": 5076.0,
+      "median": 5000.0,
+      "std": 504.1
+    }
+  },
+  "mass_by_sex": {
+    "FEMALE": 3862.3,
+    "MALE": 4545.7
+  },
+  "k_range": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "inertia": [
+    565.7,
+    379.4,
+    300.4,
+    232.6,
+    204.4,
+    187.0,
+    171.0
+  ],
+  "silhouette": [
+    0.532,
+    0.447,
+    0.4,
+    0.379,
+    0.368,
+    0.331,
+    0.296
+  ],
+  "k": 3,
+  "final_inertia": 379.4,
+  "final_silhouette": 0.447,
+  "n_iter": 5,
+  "cluster_sizes": {
+    "Cluster 1 - Small": 132,
+    "Cluster 2 - Medium": 87,
+    "Cluster 3 - Large": 123
+  },
+  "cluster_profile": {
+    "Cluster 1 - Small": {
+      "bill_length_mm": 38.2,
+      "bill_depth_mm": 18.1,
+      "flipper_length_mm": 188.4,
+      "body_mass_g": 3584.7
+    },
+    "Cluster 2 - Medium": {
+      "bill_length_mm": 47.5,
+      "bill_depth_mm": 18.8,
+      "flipper_length_mm": 196.9,
+      "body_mass_g": 3902.0
+    },
+    "Cluster 3 - Large": {
+      "bill_length_mm": 47.5,
+      "bill_depth_mm": 15.0,
+      "flipper_length_mm": 217.2,
+      "body_mass_g": 5076.0
+    }
+  },
+  "cluster_vs_species": {
+    "Cluster 1 - Small": {
+      "Adelie": 127,
+      "Chinstrap": 5,
+      "Gentoo": 0
+    },
+    "Cluster 2 - Medium": {
+      "Adelie": 24,
+      "Chinstrap": 63,
+      "Gentoo": 0
+    },
+    "Cluster 3 - Large": {
+      "Adelie": 0,
+      "Chinstrap": 0,
+      "Gentoo": 123
+    }
+  },
+  "ARI_vs_species": 0.793,
+  "purity": 0.915,
+  "centroids": {
+    "Cluster 1 - Small": {
+      "bill_length_mm": 38.2,
+      "bill_depth_mm": 18.1,
+      "flipper_length_mm": 188.4,
+      "body_mass_g": 3584.7
+    },
+    "Cluster 2 - Medium": {
+      "bill_length_mm": 47.5,
+      "bill_depth_mm": 18.8,
+      "flipper_length_mm": 196.9,
+      "body_mass_g": 3902.0
+    },
+    "Cluster 3 - Large": {
+      "bill_length_mm": 47.5,
+      "bill_depth_mm": 15.0,
+      "flipper_length_mm": 217.2,
+      "body_mass_g": 5076.0
+    }
+  },
+  "pca_var": [
+    0.688,
+    0.193
+  ],
+  "reg": {
+    "slope": 49.686,
+    "intercept": -5780.83,
+    "r": 0.8712,
+    "r2": 0.759,
+    "p": 4.370680963000598e-107,
+    "se_slope": 1.518,
+    "n": 342
+  },
+  "reg_test": {
+    "r2": 0.782,
+    "rmse": 380.7,
+    "mae": 315.9,
+    "n_train": 273,
+    "n_test": 69,
+    "slope": 48.83,
+    "intercept": -5614.07
+  },
+  "pred_example": {
+    "180": 3163,
+    "200": 4156,
+    "220": 5150
+  },
+  "resid_std": 393.1
+}
